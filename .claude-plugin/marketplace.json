@@ -1,0 +1,21 @@
+{
+  "name": "buffett-legacy",
+  "owner": {
+    "name": "Lightning Studios",
+    "url": "https://www.lightningstudios.ai"
+  },
+  "metadata": {
+    "description": "Plugins from Buffett Legacy, a study of how Warren Buffett thought. Independent; not affiliated with Berkshire Hathaway or Warren Buffett's estate."
+  },
+  "plugins": [
+    {
+      "name": "buffett-legacy",
+      "source": "./plugin",
+      "description": "Learn from how Warren Buffett thought: his ideas, lessons, cases, sayings and numbers, each pointing to his letters. Not investment advice.",
+      "version": "0.1.0",
+      "category": "education",
+      "license": "Apache-2.0",
+      "homepage": "https://lightningstudios.ai/buffett-legacy"
+    }
+  ]
+}

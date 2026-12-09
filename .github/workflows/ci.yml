@@ -1,0 +1,15 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e '.[dev]'
+      - run: ruff check gateway apikeys tests
+      - run: python -m pytest -q
+      # The code-only repository has no release data, so the release check runs only where the data is.
+      - run: if [ -f scripts/validate_release.py ]; then python scripts/validate_release.py; fi

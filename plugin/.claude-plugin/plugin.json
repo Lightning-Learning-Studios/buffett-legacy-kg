@@ -1,0 +1,15 @@
+{
+  "name": "buffett-legacy",
+  "displayName": "Buffett Legacy: How He Thought",
+  "version": "0.1.0",
+  "description": "Learn from how Warren Buffett thought. Find his ideas, lessons, cases and sayings, trace how a view changed, and see the numbers he reported, each with a pointer to his letters. Free with a key. Independent; not affiliated with Berkshire Hathaway or Warren Buffett's estate. Not investment advice.",
+  "author": {
+    "name": "Lightning Studios",
+    "url": "https://www.lightningstudios.ai"
+  },
+  "homepage": "https://lightningstudios.ai/buffett-legacy",
+  "privacyPolicyUrl": "https://buffett-legacy-kg-gateway-production.up.railway.app/privacy",
+  "repository": "https://github.com/Lightning-Learning-Studios/buffett-legacy-kg",
+  "license": "Apache-2.0",
+  "keywords": ["buffett", "investing-history", "business", "decision-making", "study", "shareholder-letters"]
+}

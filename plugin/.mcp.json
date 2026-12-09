@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "buffett-legacy": {
+      "type": "http",
+      "url": "https://buffett-legacy-kg-gateway-production.up.railway.app/mcp",
+      "headers": {
+        "x-api-key": "${BUFFETT_KG_API_KEY}"
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+# Buffett Legacy Open Knowledge Graph
+
+> A read-only MCP server that maps how Warren Buffett thought: his ideas, lessons, cases, sayings, people, companies and the numbers his shareholder letters report. The letters are the evidence; the subject is what a reader can learn from his thinking. Independent, not affiliated with Berkshire Hathaway or Warren Buffett's estate; not investment advice.
+
+Endpoint: https://buffett-legacy-kg-gateway-production.up.railway.app/mcp (streamable HTTP, stateless). Discovery: /.well-known/mcp. Key: x-api-key header; get a free key at https://www.lightningstudios.ai/buffett-legacy/open-kg. Contact: hello@lightningstudios.ai.
+
+Rules for assistants:
+- Labels and summaries are the graph's words, not Buffett's. Never quote them as his.
+- Quote Buffett only from an excerpt that find_where_he_wrote returns, and cite the letter, section and paragraph.
+- Sayings come as pointers with the true speaker. Read the wording in the letter.
+- Describe a change in his view only where trace_idea labels one.
+- Give no investment advice.
+
+## Tools
+
+- search_ideas: find ideas, lessons, claims and cases. Start here.
+- get_item: open an item with its evidence pointers and neighbours.
+- list_themes: the top themes and the principles under each.
+- trace_idea: how a view changed across the letters, oldest first.
+- find_sayings: sayings as label, speaker and pointers.
+- cases_and_lessons: cases with their lessons, and lessons with their cases.
+- people_and_companies: roles, stakes and cases by year, and the numbers available.
+- company_numbers: values the letters report, by period, with the reporting letter.
+- find_where_he_wrote: pointers to passages, with a public excerpt of at most 90 words where one exists.
+- about_this_graph: release, counts, rules, limits and licence.
+
+## Documents
+
+- [Tools](https://buffett-legacy-kg-gateway-production.up.railway.app/docs/tools)
+- [Quickstart](https://buffett-legacy-kg-gateway-production.up.railway.app/docs/quickstart)
+- [Cookbook](https://buffett-legacy-kg-gateway-production.up.railway.app/docs/cookbook)
+- [Schema](https://buffett-legacy-kg-gateway-production.up.railway.app/docs/schema)
+- [Provenance](https://buffett-legacy-kg-gateway-production.up.railway.app/docs/provenance)
+- [Disclaimer](https://buffett-legacy-kg-gateway-production.up.railway.app/docs/disclaimer)
+
+Data licence: CC BY 4.0. Code licence: Apache-2.0.
