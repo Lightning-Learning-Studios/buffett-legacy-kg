@@ -8,8 +8,8 @@ It reads SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY from the environment. ``crea
 key once. The table keeps only its hash, so a lost key cannot be shown again: revoke it and create a
 new one. Nothing here runs at import time, and the gateway never calls it.
 
-Alexandria lets signed-in people create their own key in Settings. The Buffett Legacy app has no
-such page yet, so a person asks at hello@lightningstudios.ai and a team member runs this command.
+Readers create their own key on https://www.lightningstudios.ai/buffett-legacy/open-kg (the database
+function ``buffett_kg_create_key`` in ``schema.sql``). Use this command for keys a team member issues by hand.
 """
 from __future__ import annotations
 
