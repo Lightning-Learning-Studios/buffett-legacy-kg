@@ -46,7 +46,7 @@ Each file in `data/` holds one JSON object per line.
 | --- | --- |
 | `id, rel_type, source_id, target_id` | The link, its type and its two ends. |
 | `origin, report_year, event_time` | As for items. |
-| `properties` | Verification (`standard` or `adversarial`), status, the letter that tells it, browse order. |
+| `properties` | Verification (`standard` or `adversarial`), the letter that tells it, browse order, and `status`. `second_model_checked` means a model made the link and a second model checked it against the passage. `model_made` means a model made the link and code rules checked its form. No person has reviewed links one by one. |
 | `provenance` | As for items. |
 
 ### `data/evidence.jsonl`
