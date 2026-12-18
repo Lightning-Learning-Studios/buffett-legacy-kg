@@ -192,7 +192,7 @@ async def jev_scores(query: str, texts: Sequence[str], deadline_s: float = 3.0) 
         async with asyncio.timeout(deadline_s):
             async with httpx.AsyncClient(timeout=httpx.Timeout(deadline_s, connect=1)) as client:
                 r = await client.post(JEV_URL, headers={"Authorization": f"Bearer {secret}"},
-                                      json={"model": os.getenv("BUFFETT_JEV_MODEL", "jev-latest"),
+                                      json={"model": os.getenv("BUFFETT_JEV_MODEL", "jev-1.16.0"),
                                             "state": {"question": query}, "questions": questions})
                 r.raise_for_status()
                 answers = r.json().get("answers")
